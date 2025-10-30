@@ -1,0 +1,89 @@
+/* ==========================
+   🌟 Estilo Modern React App
+   ========================== */
+
+:root {
+  --bg-gradient: linear-gradient(135deg, #1e1e2f, #232946);
+  --card-bg: #2a2a40;
+  --accent: #61dafb;
+  --text-main: #ffffff;
+  --text-muted: #b0b3c1;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+#root {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem;
+  text-align: center;
+}
+
+/* ---------- Logo ---------- */
+.logo {
+  height: 7em;
+  padding: 1.5em;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 1.5em var(--accent));
+}
+
+/* ---------- Tarjeta central ---------- */
+.card {
+  background: var(--card-bg);
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow);
+  padding: 2.5rem;
+  margin-top: 2rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- Título ---------- */
+h1 {
+  font-size: 2.2rem;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+/* ---------- Botón ---------- */
+button {
+  background: var(--accent);
+  color: #000;
+  border: none;
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #4cc9f0;
+  transform: scale(1.05);
+}
+
+/* ---------- Texto secundario ---------- */
+.read-the-docs {
+  color: var(--text-muted);
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+}

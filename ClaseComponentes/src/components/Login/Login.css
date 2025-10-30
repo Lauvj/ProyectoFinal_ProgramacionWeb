@@ -1,0 +1,102 @@
+/* ================================
+   🌿 Login Moderno y Responsivo
+   ================================ */
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #a8edea, #fed6e3);
+    font-family: "Poppins", sans-serif;
+}
+
+/* ---------- Contenedor Principal ---------- */
+.contenedor-login {
+    background: #ffffff;
+    border-radius: 20px;
+    width: 400px;
+    max-width: 90%;
+    padding: 3rem 2.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contenedor-login:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------- Título ---------- */
+.contenedor-login h2 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    letter-spacing: 0.5px;
+}
+
+/* ---------- Campos de Entrada ---------- */
+.inputLogin {
+    width: 100%;
+    height: 45px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 1rem;
+    padding: 0 1rem;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+.inputLogin:focus {
+    outline: none;
+    border-color: #4cc9f0;
+    box-shadow: 0 0 8px rgba(76, 201, 240, 0.4);
+}
+
+/* ---------- Botón ---------- */
+.btnLogin {
+    width: 100%;
+    height: 45px;
+    background: linear-gradient(135deg, #4cc9f0, #4361ee);
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btnLogin:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #4895ef, #3f37c9);
+}
+
+/* ---------- Enlaces ---------- */
+.contenedor-login a {
+    color: #4361ee;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    transition: color 0.3s ease;
+}
+
+.contenedor-login a:hover {
+    color: #3a0ca3;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 500px) {
+    .contenedor-login {
+        padding: 2rem 1.5rem;
+    }
+
+    .contenedor-login h2 {
+        font-size: 1.5rem;
+    }
+}
